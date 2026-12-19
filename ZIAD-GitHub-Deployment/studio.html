@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="ZIAD Construction &amp; Consultant — Interactive Studio" name="description"/>
+  <title>
+   Interactive Studio | ZIAD
+  </title>
+  <link href="assets/company-logo.webp" rel="icon" type="image/webp"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="config.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="index.html">
+    <img alt="ZIAD company logo" src="assets/company-logo.webp"/>
+    <span>
+     ZIAD
+     <small>
+      CONSTRUCTION &amp; CONSULTANT
+     </small>
+    </span>
+   </a>
+   <button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu" id="menu">
+    ☰
+   </button>
+   <nav id="site-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="services.html">
+     Services
+    </a>
+    <a href="projects.html">
+     Projects
+    </a>
+    <a aria-current="page" href="studio.html">
+     3D Studio
+    </a>
+    <a href="process.html">
+     Process
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="intro">
+    <small>
+     DIGITAL EXPERIENCE
+    </small>
+    <h1>
+     Explore architecture in motion.
+    </h1>
+    <p>
+     Explore architectural imagery. Recorded video views are not genuine interactive 3D models.
+    </p>
+   </section>
+   <section>
+    <video controls="" data-src="assets/film.mp4" hidden="" id="studioVideo" playsinline="" poster="assets/front.jpg" preload="metadata">
+    </video>
+    <label hidden="">
+     Scrub through the reference film
+     <input id="scrub" max="1000" min="0" type="range" value="0"/>
+    </label>
+    <div id="studioFallback">
+     <img alt="Murad Hasan Villa architectural visual" class="large zoom" src="assets/murad-hasan-villa.webp"/>
+     <p>
+      Explore our project imagery. Recorded walkthroughs and interactive models will be available when approved media is supplied.
+     </p>
+     <a class="btn" href="projects.html">
+      Explore the portfolio ↗
+     </a>
+    </div>
+    <p hidden="" id="studioCredit">
+     Architectural reference film: KH Design. Recorded views only; not a genuine 3D model.
+    </p>
+   </section>
+  </main>
+  <footer>
+   <div>
+    <h2>
+     Imagine better. Build stronger.
+    </h2>
+    <p>
+     ZIAD Construction &amp; Consultant
+     <br/>
+     Flat No. F-13, Golden Shower, 137/16 Mazar Road, Mirpur-1, Dhaka
+    </p>
+   </div>
+   <div>
+    <a href="tel:+8801911827279">
+     +880 1911-827279
+    </a>
+    <br/>
+    <a href="mailto:ziadconstruction1@gmail.com">
+     ziadconstruction1@gmail.com
+    </a>
+    <br/>
+    <a href="https://wa.me/8801911827279">
+     WhatsApp ↗
+    </a>
+    <br/>
+    <a href="contact.html?type=consultation#enquiry">
+     Free consultation ↗
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>

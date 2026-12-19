@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="ZIAD Construction &amp; Consultant — Projects" name="description"/>
+  <title>
+   Projects | ZIAD
+  </title>
+  <link href="assets/company-logo.webp" rel="icon" type="image/webp"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="config.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="index.html">
+    <img alt="ZIAD company logo" src="assets/company-logo.webp"/>
+    <span>
+     ZIAD
+     <small>
+      CONSTRUCTION &amp; CONSULTANT
+     </small>
+    </span>
+   </a>
+   <button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu" id="menu">
+    ☰
+   </button>
+   <nav id="site-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="services.html">
+     Services
+    </a>
+    <a aria-current="page" href="projects.html">
+     Projects
+    </a>
+    <a href="studio.html">
+     3D Studio
+    </a>
+    <a href="process.html">
+     Process
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="intro">
+    <small>
+     PORTFOLIO
+    </small>
+    <h1>
+     Architecture in focus.
+    </h1>
+    <p>
+     Explore our supplied company project portfolio, upcoming developments and separate architectural inspiration references.
+    </p>
+   </section>
+   <section>
+    <label for="filter">
+     Explore by project status
+     <select id="filter">
+      <option value="all">
+       All projects and references
+      </option>
+      <option value="completed">
+       Successfully handed over
+      </option>
+      <option value="upcoming">
+       Upcoming projects
+      </option>
+      <option value="res">
+       All company residential projects
+      </option>
+      <option value="reference">
+       Architectural inspiration only
+      </option>
+     </select>
+    </label>
+    <p id="filterCount" role="status">
+    </p>
+    <div class="grid" id="projectGrid">
+     <a class="tile project-tile" data-category="res" data-status="upcoming" href="murad-hasan-villa.html">
+      <img alt="Murad Hasan Villa — supplied architectural visual" height="500" loading="lazy" src="assets/murad-hasan-villa.webp" width="800"/>
+      <div>
+       <small>
+        Duplex residential house · Madaripur
+       </small>
+       <h3>
+        Murad Hasan Villa ↗
+       </h3>
+       <span class="project-status upcoming">
+        Upcoming
+       </span>
+       <p class="project-role">
+        Design &amp; Drawing
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="res" data-status="completed" href="rubana-house.html">
+      <img alt="Mrs Ummeh Rubana House — supplied architectural visual" height="500" loading="lazy" src="assets/rubana-house.webp" width="800"/>
+      <div>
+       <small>
+        G+9 residential building · Dhaka
+       </small>
+       <h3>
+        Mrs Ummeh Rubana House ↗
+       </h3>
+       <span class="project-status completed">
+        Successfully handed over
+       </span>
+       <p class="project-role">
+        Project Management Consultancy
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="res" data-status="completed" href="romjan-ali-villa.html">
+      <img alt="Romjan Ali Villa — supplied architectural visual" height="500" loading="lazy" src="assets/romjan-ali-villa.webp" width="800"/>
+      <div>
+       <small>
+        Residential villa · Sirajganj
+       </small>
+       <h3>
+        Romjan Ali Villa ↗
+       </h3>
+       <span class="project-status completed">
+        Successfully handed over
+       </span>
+       <p class="project-role">
+        Design, Drawing &amp; Construction
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="res" data-status="unspecified" href="zafor-house.html">
+      <img alt="Zafor House — supplied architectural visual" height="500" loading="lazy" src="assets/zafor-house.webp" width="800"/>
+      <div>
+       <small>
+        G+4 residential building · Sirajganj
+       </small>
+       <h3>
+        Zafor House ↗
+       </h3>
+       <p class="project-role">
+        Design, Drawing &amp; Construction
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="res" data-status="completed" href="mukul-hossain-villa.html">
+      <img alt="Mukul Hossain Villa — supplied architectural visual" height="500" loading="lazy" src="assets/mukul-hossain-villa.webp" width="800"/>
+      <div>
+       <small>
+        Single-storey residential building · Sirajganj
+       </small>
+       <h3>
+        Mukul Hossain Villa ↗
+       </h3>
+       <span class="project-status completed">
+        Successfully handed over
+       </span>
+       <p class="project-role">
+        Design, Drawing &amp; Construction
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="res" data-status="upcoming" href="alom-villa.html">
+      <img alt="Alom Villa — supplied architectural visual" height="500" loading="lazy" src="assets/alom-villa.webp" width="800"/>
+      <div>
+       <small>
+        G+5 residential building · Sirajganj
+       </small>
+       <h3>
+        Alom Villa ↗
+       </h3>
+       <span class="project-status upcoming">
+        Upcoming
+       </span>
+       <p class="project-role">
+        Design &amp; Drawing
+       </p>
+      </div>
+     </a>
+     <a class="tile project-tile" data-category="reference" data-status="reference" href="courtyard.html">
+      <img alt="Modern courtyard residence" loading="lazy" src="assets/front.jpg">
+       <div>
+        <small>
+         Contemporary exterior concept
+        </small>
+        <h3>
+         Modern courtyard residence ↗
+        </h3>
+       </div>
+      </img>
+     </a>
+     <a class="tile project-tile" data-category="reference" data-status="reference" href="roof.html">
+      <img alt="Garden terrace residence" loading="lazy" src="assets/garden.jpg">
+       <div>
+        <small>
+         Rooftop landscape concept
+        </small>
+        <h3>
+         Garden terrace residence ↗
+        </h3>
+       </div>
+      </img>
+     </a>
+     <a class="tile project-tile" data-category="reference" data-status="reference" href="veranda.html">
+      <img alt="Warm minimal residence" loading="lazy" src="assets/veranda.jpg">
+       <div>
+        <small>
+         Timber and outdoor living concept
+        </small>
+        <h3>
+         Warm minimal residence ↗
+        </h3>
+       </div>
+      </img>
+     </a>
+     <a class="tile project-tile" data-category="reference" data-status="reference" href="plan.html">
+      <img alt="Compact three-bedroom plan" loading="lazy" src="assets/plan.jpg">
+       <div>
+        <small>
+         Conceptual floor plan
+        </small>
+        <h3>
+         Compact three-bedroom plan ↗
+        </h3>
+       </div>
+      </img>
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div>
+    <h2>
+     Imagine better. Build stronger.
+    </h2>
+    <p>
+     ZIAD Construction &amp; Consultant
+     <br/>
+     Flat No. F-13, Golden Shower, 137/16 Mazar Road, Mirpur-1, Dhaka
+    </p>
+   </div>
+   <div>
+    <a href="tel:+8801911827279">
+     +880 1911-827279
+    </a>
+    <br/>
+    <a href="mailto:ziadconstruction1@gmail.com">
+     ziadconstruction1@gmail.com
+    </a>
+    <br/>
+    <a href="https://wa.me/8801911827279">
+     WhatsApp ↗
+    </a>
+    <br/>
+    <a href="contact.html?type=consultation#enquiry">
+     Free consultation ↗
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>

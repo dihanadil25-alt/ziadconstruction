@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="ZIAD Construction &amp; Consultant — Contact" name="description"/>
+  <title>
+   Contact | ZIAD
+  </title>
+  <link href="assets/company-logo.webp" rel="icon" type="image/webp"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="config.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="index.html">
+    <img alt="ZIAD company logo" src="assets/company-logo.webp"/>
+    <span>
+     ZIAD
+     <small>
+      CONSTRUCTION &amp; CONSULTANT
+     </small>
+    </span>
+   </a>
+   <button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu" id="menu">
+    ☰
+   </button>
+   <nav id="site-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="services.html">
+     Services
+    </a>
+    <a href="projects.html">
+     Projects
+    </a>
+    <a href="studio.html">
+     3D Studio
+    </a>
+    <a href="process.html">
+     Process
+    </a>
+    <a aria-current="page" href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="intro">
+    <small>
+     START A CONVERSATION
+    </small>
+    <h1>
+     Tell us about your vision.
+    </h1>
+    <p>
+     Arrange a free consultation, request a personalised quotation or ask about our services. No obligation.
+    </p>
+   </section>
+   <section class="split contact-layout">
+    <form action="https://api.web3forms.com/submit" id="enquiry" method="post">
+     <small>
+      START YOUR PROJECT
+     </small>
+     <h2>
+      How can we help?
+     </h2>
+     <input name="access_key" type="hidden" value=""/>
+     <input name="subject" type="hidden" value="New enquiry — ZIAD website"/>
+     <input name="from_name" type="hidden" value="ZIAD website"/>
+     <input id="projectReference" name="project_reference" type="hidden" value=""/>
+     <div class="fields">
+      <label>
+       Full name *
+       <input autocomplete="name" maxlength="120" name="name" required=""/>
+      </label>
+      <label>
+       Phone number *
+       <input autocomplete="tel" maxlength="40" name="phone" required="" type="tel"/>
+      </label>
+      <label>
+       Email address
+       <input autocomplete="email" maxlength="150" name="email" type="email"/>
+      </label>
+      <label>
+       Project location
+       <input maxlength="200" name="location"/>
+      </label>
+     </div>
+     <label>
+      How can we help?
+      <select id="requestType" name="request_type">
+       <option value="Free consultation">
+        Free consultation
+       </option>
+       <option value="Quotation request">
+        Request a quotation
+       </option>
+       <option value="General enquiry">
+        General enquiry
+       </option>
+      </select>
+     </label>
+     <label>
+      Required service
+      <select name="service">
+       <option>
+        Not sure yet
+       </option>
+       <option>
+        Impression &amp; Architectural Concepts
+       </option>
+       <option>
+        Design, Engineering &amp; Costing
+       </option>
+       <option>
+        Civil &amp; Construction Works
+       </option>
+       <option>
+        Metal &amp; Fabrication Works
+       </option>
+       <option>
+        Thai Aluminium, Glass, Tiles &amp; Finishing
+       </option>
+       <option>
+        Furniture &amp; Interior Solutions
+       </option>
+       <option>
+        Project Management Consultancy
+       </option>
+       <option>
+        Multiple services
+       </option>
+      </select>
+     </label>
+     <label>
+      Tell us about your project *
+      <textarea maxlength="5000" name="message" placeholder="Your ideas, approximate floor area, requirements or questions..." required=""></textarea>
+     </label>
+     <input autocomplete="off" hidden="" name="botcheck" tabindex="-1" type="checkbox"/>
+     <p class="form-note">
+      Your details will be sent through Web3Forms to ZIAD for responding to your enquiry. Please do not include passwords, identity documents or payment information.
+     </p>
+     <button class="btn" id="sendEnquiry" type="submit">
+      Send enquiry ↗
+     </button>
+     <p aria-live="polite" id="formStatus" role="status">
+     </p>
+     <noscript>
+      <p>
+       Please enable JavaScript to submit, or contact us directly by email or WhatsApp.
+      </p>
+     </noscript>
+    </form>
+    <div>
+     <small>
+      CONTACT THE TEAM
+     </small>
+     <h2>
+      Let's talk.
+     </h2>
+     <p>
+      Flat No. F-13, Golden Shower, 137/16 Mazar Road, Mirpur-1, Dhaka
+     </p>
+     <p>
+      <a href="tel:+8801911827279">
+       +880 1911-827279
+      </a>
+     </p>
+     <p>
+      <a href="mailto:ziadconstruction1@gmail.com">
+       ziadconstruction1@gmail.com
+      </a>
+     </p>
+     <p>
+      <a class="btn" href="https://wa.me/8801911827279">
+       Open WhatsApp ↗
+      </a>
+     </p>
+     <p>
+      Free consultation. No obligation.
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div>
+    <h2>
+     Imagine better. Build stronger.
+    </h2>
+    <p>
+     ZIAD Construction &amp; Consultant
+     <br/>
+     Flat No. F-13, Golden Shower, 137/16 Mazar Road, Mirpur-1, Dhaka
+    </p>
+   </div>
+   <div>
+    <a href="tel:+8801911827279">
+     +880 1911-827279
+    </a>
+    <br/>
+    <a href="mailto:ziadconstruction1@gmail.com">
+     ziadconstruction1@gmail.com
+    </a>
+    <br/>
+    <a href="https://wa.me/8801911827279">
+     WhatsApp ↗
+    </a>
+    <br/>
+    <a href="contact.html?type=consultation#enquiry">
+     Free consultation ↗
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>
